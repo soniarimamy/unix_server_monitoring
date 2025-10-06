@@ -47,7 +47,7 @@ system-dashboard/
 ### 💻 Mode local (sans Docker)
 1) Cloner le dépôt :
 ```
-git clone https://github.com/<votre-utilisateur>/unix_server_monitoring.git
+git clone https://github.com/soniarimamy/unix_server_monitoring.git
 ```
 2) Installer les dépendances :
 ```
