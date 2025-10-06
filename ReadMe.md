@@ -95,3 +95,15 @@ Tapez l'url suivant dans votre navigateur web
 http://localhost:5000
 ```
 ![img.png](img.png)
+
+## 👨‍💻 Auteur
+- Rochel SONIARIMAMY
+- 📍 Madagascar
+- 📧 [rochel.soniarimamy@gmail.com](rochel.soniarimamy@gmail.com)
+- 🧠 Projet éducatif : Surveillance serveur unix/linux avec Flask & Docker
+
+## 🧾 Licence
+
+Ce projet est distribué sous la licence MIT — libre d’utilisation, de modification et de distribution.
+
+MIT License © 2025 — Rochel SONIARIMAMY
