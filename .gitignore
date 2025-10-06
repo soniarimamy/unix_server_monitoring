@@ -1,0 +1,61 @@
+# .gitignore
+
+# --- Environnement virtuel ---
+env/
+venv/
+.venv/
+
+# --- Dépendances Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.log
+
+# --- Configurations système ---
+.DS_Store
+Thumbs.db
+
+# --- IDE / éditeur ---
+.vscode/
+.idea/
+*.iml
+
+# --- Tests et rapports ---
+.coverage
+htmlcov/
+.cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# --- Fichiers temporaires ---
+*.tmp
+*.bak
+*.swp
+
+# --- Build / distribution ---
+build/
+dist/
+*.manifest
+
+# --- Docker ---
+*.pid
+*.tar
+.docker/
+docker-compose.override.yml
+
+# --- Secrets / configurations ---
+.env
+*.env.local
+*.env.dev
+*.env.prod
+*.env.test
+
+# --- Jupyter notebooks checkpoints ---
+.ipynb_checkpoints/

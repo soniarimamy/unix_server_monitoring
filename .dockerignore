@@ -1,0 +1,49 @@
+# .dockerignore
+
+# Environnements virtuels
+env/
+venv/
+.venv/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Fichiers d’éditeur et IDE
+.vscode/
+.idea/
+*.iml
+
+# Fichiers Git
+.git/
+.gitignore
+
+# Tests et rapports
+*.log
+.coverage
+.pytest_cache/
+htmlcov/
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+
+# Build et distributions
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Fichiers d'environnement
+.env
+*.env.local
+*.env.dev
+*.env.prod
+*.env.test
